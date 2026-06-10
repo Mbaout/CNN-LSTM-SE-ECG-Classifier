@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Large or generated artifacts
+data/raw/*
+!data/raw/.gitkeep
+results/models/*.h5
+results/models/*.keras
+results/figures/*.png
+results/figures/*.jpg
+
+# Local logs
+*.log
+
